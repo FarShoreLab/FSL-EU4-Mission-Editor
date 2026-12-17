@@ -1,0 +1,18 @@
+# Only FSL sources and publishing documents belong in this repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/NOTICE.md
+!/README.md
+!/安装.cmd
+!/src/
+/src/*
+!/src/*.cjs
+!/src/*.js
+!/src/*.css
+!/src/agent.mdc
+!/src/attach.inc
+!/src/build.py
+!/src/Launcher.cs
+!/src/使用指南.md
